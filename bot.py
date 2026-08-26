@@ -11,7 +11,7 @@ from telegram.ext import (
     ContextTypes,
 )
 
-from data.quiz_data import QUESTIONS, ANIMALS
+from quiz_data import QUESTIONS, ANIMALS
 
 load_dotenv()
 TOKEN = os.getenv("BOT_TOKEN")
